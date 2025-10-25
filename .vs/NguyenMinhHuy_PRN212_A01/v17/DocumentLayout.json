@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C-Sharp\\Assignment1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\customer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\customer\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\customer\\pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\customer\\pages\\historypage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\customer\\dialogs\\profiledialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\customer\\dialogs\\profiledialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\customermainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\customermainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\customer\\pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\customer\\pages\\historypage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\customer\\historyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\customer\\historyviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\customer\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\customer\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\customer\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\customer\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\admin\\pages\\customerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\admin\\pages\\customerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\admin\\dialogs\\customerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\admin\\dialogs\\customerdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\views\\admin\\dialogs\\roomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\views\\admin\\dialogs\\roomdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|d:\\c-sharp\\assignment1\\nguyenminhhuywpf\\viewmodels\\admin\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6393A15-B671-466A-99E5-980642FDD6F2}|NguyenMinhHuyWPF\\NguyenMinhHuyWPF.csproj|solutionrelative:nguyenminhhuywpf\\viewmodels\\admin\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 119,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProfileDialog.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Dialogs\\ProfileDialog.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Customer\\Dialogs\\ProfileDialog.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Dialogs\\ProfileDialog.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Customer\\Dialogs\\ProfileDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T09:02:14.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HistoryViewModel.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Customer\\HistoryViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\Customer\\HistoryViewModel.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Customer\\HistoryViewModel.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\Customer\\HistoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:05:17.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HistoryPage.xaml.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T08:03:52.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerMainWindow.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\CustomerMainWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\CustomerMainWindow.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\CustomerMainWindow.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\CustomerMainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:47:35.109Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T07:17:28.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HistoryPage.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\HistoryPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T07:17:22.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Customer\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\Customer\\ProfileViewModel.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Customer\\ProfileViewModel.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\Customer\\ProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:27:24.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Customer\\Pages\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T07:17:39.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerDialog.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\CustomerDialog.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\CustomerDialog.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\CustomerDialog.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\CustomerDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T06:31:16.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RoomDialog.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\RoomDialog.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\RoomDialog.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\RoomDialog.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Admin\\Dialogs\\RoomDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T06:31:01.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerPage.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Pages\\CustomerPage.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\Views\\Admin\\Pages\\CustomerPage.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\Views\\Admin\\Pages\\CustomerPage.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\Views\\Admin\\Pages\\CustomerPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-25T06:15:30.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T05:05:06.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\appsettings.json",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\appsettings.json",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T18:30:26.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:23:50.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\MainWindow.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\MainWindow.xaml*",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:47:29.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\LoginWindow.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\LoginWindow.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:47:20.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\App.xaml",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\App.xaml",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\App.xaml",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-23T03:47:16.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:21:05.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Admin\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\Admin\\CustomerViewModel.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\Admin\\CustomerViewModel.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\Admin\\CustomerViewModel.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAA/wCEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:23:04.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\RelayCommand.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\RelayCommand.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:21:34.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenMinhHuyWPF\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\C-Sharp\\Assignment1\\NguyenMinhHuyWPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "NguyenMinhHuyWPF\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T04:21:13.107Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
